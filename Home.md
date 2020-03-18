@@ -18,3 +18,6 @@
 
 ![schema](https://cdn1.savepice.ru/uploads/2020/3/18/e293a2c38405408641c797b58a82afd5-full.jpg)
 
+
+![scheme](https://github.com/ValeriaPlatonova/-/blob/master/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC.jpg?raw=true)
+
